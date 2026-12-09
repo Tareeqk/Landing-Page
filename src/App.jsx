@@ -28,6 +28,7 @@ const Blogs              = lazy(() => import('./Pages/Blogs'));
 const BlogPage           = lazy(() => import('./Pages/BlogPage'));
 const BecomePartner      = lazy(() => import('./Pages/BecomePartner'));
 const DownloadApp        = lazy(() => import('./Pages/DownloadApp'));
+const GetApp             = lazy(() => import('./Pages/GetApp'));
 const AllAreas            = lazy(() => import('./Pages/AllAreas'));
 const Pricing             = lazy(() => import('./Pages/Pricing'));
 const NotFound           = lazy(() => import('./Pages/NotFound'));
@@ -179,6 +180,8 @@ function App() {
     <Suspense fallback={<PageLoader />}>
       <Routes>
         <Route path="/" element={<Navigate to="/en/" replace />} />
+        {/* Device-detecting store redirect for QR codes (no layout/header). */}
+        <Route path="/get-app" element={<GetApp />} />
 
         <Route path="/:lang" element={<MainLayout isDark={isDark} setIsDark={setIsDark} />}>
           <Route index element={<Home />} />
