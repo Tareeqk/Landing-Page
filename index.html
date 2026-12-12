@@ -68,6 +68,7 @@
         var CONSENT_VERSION = 1
         var CONSENT_MAX_AGE_MS = 182 * 24 * 60 * 60 * 1000
         var granted = false
+        var declined = false
         try {
           var stored = JSON.parse(localStorage.getItem("tk_cookie_consent") || "null")
           var isCurrent =
@@ -76,13 +77,35 @@
             typeof stored.timestamp === "number" &&
             Date.now() - stored.timestamp <= CONSENT_MAX_AGE_MS
           granted = !!(isCurrent && stored.analytics)
+          // An explicit, still-valid "decline" must survive reloads even in
+          // regions that default to granted.
+          declined = !!(isCurrent && stored.analytics === false)
         } catch (e) {}
+
+        // Regions that legally require opt-in (EEA + UK + Switzerland):
+        // denied until the visitor accepts in the banner.
         gtag("consent", "default", {
           analytics_storage: granted ? "granted" : "denied",
           ad_storage: granted ? "granted" : "denied",
           ad_user_data: granted ? "granted" : "denied",
           ad_personalization: granted ? "granted" : "denied",
+          region: ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"],
+          wait_for_update: 500,
         })
+
+        // Everywhere else (including the UAE): granted by default so call,
+        // WhatsApp and app-download conversions are measured, not just
+        // modeled. A visitor who declined in the banner stays denied.
+        gtag("consent", "default", {
+          analytics_storage: declined ? "denied" : "granted",
+          ad_storage: declined ? "denied" : "granted",
+          ad_user_data: declined ? "denied" : "granted",
+          ad_personalization: declined ? "denied" : "granted",
+        })
+
+        // Keep the ad click id across pages when ad_storage is denied.
+        gtag("set", "url_passthrough", true)
+        gtag("set", "ads_data_redaction", true)
       })()
 
       gtag("js", new Date())
