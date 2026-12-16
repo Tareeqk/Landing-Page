@@ -1876,6 +1876,8 @@
     "successAlert": "Message sent successfully!",
     "genericErrorAlert": "Something went wrong.",
     "validationErrorAlert": "Please fix the highlighted fields and try again.",
+    "captchaLabel": "Verification",
+    "captchaRequired": "Please complete the verification challenge before submitting.",
     "errorAlert": "Something went wrong. Please try again."
   },
   "cji": {

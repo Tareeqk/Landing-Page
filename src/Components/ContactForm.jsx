@@ -4,11 +4,13 @@ import {
   FiMapPin,
   FiPhone,
   FiSend,
+  FiShield,
 } from "react-icons/fi";
 import { useTranslation } from "react-i18next";
 import FormStatusBanner from "./FormStatusBanner";
 import { trackConversion } from "../utils/adsTracking";
 import { getAttribution } from "../utils/attribution";
+import useTurnstile from "../hooks/useTurnstile";
 
 // Built entirely with Tailwind utility classes (bg-white, text-black, etc.)
 // with no dark-mode handling, so it stayed a bright card regardless of the
@@ -101,12 +103,22 @@ const API_FIELD_NAME = {
   email: "email",
   subject: "subject",
   message: "message",
+  captchaToken: "captcha_token",
 };
 
 export default function ContactSection() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const baseUrl = import.meta.env.VITE_BASE_URL;
   useContactFormStyles();
+
+  // Cloudflare Turnstile, same widget and backend check as PartnerForm.jsx.
+  // The token is single-use, so it is reset after every attempt.
+  const turnstileSiteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY;
+  const {
+    containerRef: turnstileRef,
+    token: captchaToken,
+    reset: resetCaptcha,
+  } = useTurnstile(turnstileSiteKey, i18n.language);
 
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState(null);
@@ -119,6 +131,9 @@ export default function ContactSection() {
     subject: "",
     message: "",
   });
+  // Bot trap: hidden from people, so only a script that fills every field
+  // ever puts something in it. The backend drops those submissions.
+  const [website, setWebsite] = useState("");
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -144,6 +159,15 @@ export default function ContactSection() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
+    // Caught before a network round trip when the widget has not finished
+    // solving yet or the browser blocked it. The backend check is the real
+    // security boundary; this is only a UX nicety.
+    if (turnstileSiteKey && !captchaToken) {
+      setStatus(null);
+      setFieldErrors((prev) => ({ ...prev, captchaToken: t("contact.captchaRequired") }));
+      return;
+    }
+
     try {
       setLoading(true);
       setStatus(null);
@@ -165,6 +189,8 @@ export default function ContactSection() {
           phone: formData.mobile ? `+971${formData.mobile}` : null,
           subject: formData.subject,
           message: formData.message,
+          website,
+          captcha_token: captchaToken,
           // Where the visitor came from; only present once they accepted analytics cookies.
           ...(attribution ? { attribution } : {}),
         }),
@@ -198,8 +224,22 @@ export default function ContactSection() {
       setStatus({ type: "error", message: t("contact.errorAlert") });
     } finally {
       setLoading(false);
+      // Turnstile tokens are single-use, so every attempt needs a fresh one.
+      resetCaptcha();
     }
   };
+
+  // Clear the captcha error as soon as a token actually arrives.
+  useEffect(() => {
+    if (captchaToken) {
+      setFieldErrors((prev) => {
+        if (!prev.captchaToken) return prev;
+        const next = { ...prev };
+        delete next.captchaToken;
+        return next;
+      });
+    }
+  }, [captchaToken]);
 
   // Merged into each input's className below so a field with a
   // server-side error gets a red border/ring instead of the usual amber
@@ -699,6 +739,35 @@ export default function ContactSection() {
                     <p className="cf-field-error mt-1 text-xs text-red-600">{fieldErrors.message}</p>
                   )}
                 </div>
+
+                {/* Bot trap: off-screen, skipped by keyboard and screen readers. */}
+                <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+                  <label>
+                    Website
+                    <input
+                      type="text"
+                      name="website"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={website}
+                      onChange={(e) => setWebsite(e.target.value)}
+                    />
+                  </label>
+                </div>
+
+                {/* Cloudflare Turnstile: explicit render, this div is the mount point. */}
+                {turnstileSiteKey && (
+                  <div>
+                    <label className="cf-label mb-1.5 flex items-center gap-1.5 text-[10px] uppercase tracking-[0.18em] font-bold text-gray-400">
+                      <FiShield className="text-[11px] text-amber-500" />
+                      {t("contact.captchaLabel")}
+                    </label>
+                    <div ref={turnstileRef} className="min-h-[65px]" />
+                    {fieldErrors.captchaToken && (
+                      <p className="cf-field-error mt-1 text-xs text-red-600">{fieldErrors.captchaToken}</p>
+                    )}
+                  </div>
+                )}
 
                 {/* CTA */}
                 <div className="pt-1">

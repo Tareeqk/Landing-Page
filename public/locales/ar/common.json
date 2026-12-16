@@ -1911,6 +1911,8 @@
     "successAlert": "تم إرسال الرسالة بنجاح!",
     "genericErrorAlert": "حدث خطأ ما.",
     "validationErrorAlert": "يرجى تصحيح الحقول المميزة والمحاولة مرة أخرى.",
+    "captchaLabel": "التحقق",
+    "captchaRequired": "يرجى إكمال التحقق قبل الإرسال.",
     "errorAlert": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
   },
   "cji": {
