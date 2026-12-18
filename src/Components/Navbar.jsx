@@ -309,8 +309,8 @@ export default function Navbar({ isDark, setIsDark }) {
                   </div>
 
                   {/* Center section - Desktop Navigation */}
-                  <div className="hidden lg:flex mx-2 xl:mx-4 min-w-0 flex-1 justify-center">
-                    <div className="flex items-center gap-0.5 xl:gap-1">
+                  <div className="hidden lg:flex mx-3 xl:mx-4 min-w-0 flex-1 justify-center">
+                    <div className="flex items-center gap-0 xl:gap-1">
                       {navigation.map((item) => {
                         // Active state is a light brand-yellow tint + bold
                         // text, never a full solid fill — the solid yellow
@@ -319,7 +319,7 @@ export default function Navbar({ isDark, setIsDark }) {
                         // instead of competing visually with "here's the
                         // page you're on."
                         const linkClasses = classNames(
-                          "relative flex items-center gap-1.5 px-3 xl:px-4 py-2.5 text-sm font-bold rounded-full transition-all duration-300 whitespace-nowrap",
+                          "relative flex items-center gap-1 xl:gap-1.5 px-2.5 xl:px-4 py-2.5 text-sm font-bold rounded-full transition-all duration-300 whitespace-nowrap",
                           FOCUS_RING,
                           item.current
                             ? isDark
@@ -644,10 +644,14 @@ export default function Navbar({ isDark, setIsDark }) {
                       aria-hidden="true"
                     />
 
+                    {/* Icon-only between lg (1024px) and xl (1280px) so the
+                        bar isn't crowded; the label returns at xl+. */}
                     <Link
                       {...dl.linkProps}
+                      aria-label={t("service.downloadApp", "Download App")}
+                      title={t("service.downloadApp", "Download App")}
                       className={classNames(
-                        "hidden lg:inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-full py-1.5 ps-1.5 pe-4 text-sm font-semibold transition-all duration-300 hover:scale-105",
+                        "hidden lg:inline-flex shrink-0 items-center gap-0 xl:gap-2.5 whitespace-nowrap rounded-full py-1.5 ps-1.5 pe-1.5 xl:pe-4 text-sm font-semibold transition-all duration-300 hover:scale-105",
                         isDark
                           ? "bg-white text-black hover:bg-white/90"
                           : "bg-[#0b0d10] text-white hover:bg-black",
@@ -657,13 +661,13 @@ export default function Navbar({ isDark, setIsDark }) {
                       <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--primary-yellow)] text-black">
                         <Download className="h-4 w-4" />
                       </span>
-                      {t("service.downloadApp", "Download App")}
+                      <span className="hidden xl:inline">{t("service.downloadApp", "Download App")}</span>
                     </Link>
 
                     <a
                       href="https://booking.tareeqk.ae/login"
                       className={classNames(
-                        "hidden lg:inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-semibold text-black shadow-[0_8px_24px_rgba(247,178,5,0.35)] transition-all duration-300 hover:scale-105 hover:shadow-[0_10px_30px_rgba(247,178,5,0.5)]",
+                        "hidden lg:inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 xl:px-5 py-2.5 text-sm font-semibold text-black shadow-[0_8px_24px_rgba(247,178,5,0.35)] transition-all duration-300 hover:scale-105 hover:shadow-[0_10px_30px_rgba(247,178,5,0.5)]",
                         FOCUS_RING,
                       )}
                       style={{ background: "linear-gradient(135deg, var(--seconday-yellow), var(--primary-yellow))" }}
