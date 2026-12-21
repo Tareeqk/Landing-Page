@@ -75,8 +75,8 @@
     "viewAllAreas": "View all areas"
   },
   "landing": {
-    "title": "CAR RECOVERY & TOWING SERVICES IN DUBAI",
-    "subtitle": "Tareeqk provides 24/7 car recovery, towing services,roadside assistance, battery jump start, flat tire repair and punture repair across Dubai.",
+    "title": "CAR RECOVERY & TOWING SERVICES ACROSS THE UAE",
+    "subtitle": "Tareeqk provides 24/7 car recovery, towing, roadside assistance, battery jump start and flat tyre repair across the UAE: Dubai, Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah.",
     "book": "Book Now",
     "download": "Download",
     "vehicle": "Towing Services for All Kinds of Vehicles",
@@ -86,12 +86,12 @@
       "battery": "Battery Service",
       "tire": "Tire Service"
     },
-    "eyebrow": "24 / 7 · Fast Response  · Dubai",
+    "eyebrow": "24 / 7 · Fast Response · All UAE",
     "callNow": "Call Now",
     "heroTruckAlt": "Tareeqk tow truck",
     "trust": {
       "dispatchValue": "15-min",
-      "dispatchLabel": "Avg. Dispatch",
+      "dispatchLabel": "Avg. Dispatch in Dubai",
       "availabilityValue": "24/7",
       "availabilityLabel": "Around The Clock",
       "ratingValue": "📡 ",
@@ -99,7 +99,7 @@
       "googleReviewsLabel": "{{count}} Google Reviews"
     },
     "trustShort": {
-      "dispatch": "Avg. dispatch",
+      "dispatch": "Dubai avg. dispatch",
       "availability": "Always open",
       "tracking": "Live tracking",
       "rating": "Google rating"
@@ -1811,8 +1811,8 @@
   "whatsapp": "WhatsApp us",
   "meta": {
     "home": {
-      "title": "Car Recovery in Dubai | 24/7 Towing & Roadside Assistance",
-      "description": "Fast, reliable towing and roadside assistance in Dubai. Available 24/7 for car recovery, battery jump start, tire change and more."
+      "title": "Car Recovery & Towing in the UAE | 24/7 Roadside Assistance",
+      "description": "24/7 car recovery, towing and roadside assistance across the UAE: Dubai, Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. Battery jump start, flat tyre repair and more."
     },
     "download": {
       "title": "Download the Tareeqk App | iOS & Android Customer and Driver Apps",
@@ -2175,7 +2175,7 @@
       },
       {
         "question": "Do you cover Sharjah border areas near Deira?",
-        "answer": "We primarily serve Dubai. For locations very close to the Sharjah border, contact us to confirm coverage for your specific location."
+        "answer": "Yes. Tareeqk serves all emirates across the UAE, including Sharjah. Share your location in the app or on WhatsApp and we will confirm the expected arrival time for your exact spot."
       },
       {
         "question": "Is car battery replacement available in Deira?",
@@ -2707,7 +2707,7 @@
       },
       {
         "question": "Do you cover areas near the Sharjah border close to Al Qusais?",
-        "answer": "We primarily serve Dubai; for locations right at the border, contact us to confirm coverage."
+        "answer": "Yes. Tareeqk serves all emirates across the UAE, including Sharjah. Share your location in the app or on WhatsApp and we will confirm the expected arrival time."
       },
       {
         "question": "Can you help with a flat tyre in the Al Qusais industrial area?",

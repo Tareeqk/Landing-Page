@@ -35,8 +35,8 @@ const TRANSLATIONS = {
   en: {
     alternateName: 'Tareeqk Roadside Assistance',
     description:
-      '24/7 car recovery and towing service in Dubai. Fast response, licensed RTA operator. Services include towing, battery boost, flat tyre and accident recovery.',
-    slogan: 'Beyond Reliable – 24/7 Car Recovery in Dubai',
+      '24/7 car recovery and towing service across the UAE. Fast response, licensed RTA operator. Services include towing, battery boost, flat tyre and accident recovery.',
+    slogan: 'Beyond Reliable – 24/7 Car Recovery Across the UAE',
     paymentAccepted: 'Cash, Credit Card, Online Payment',
     knowsAbout: [
       'Car Recovery', 'Towing Service', 'Roadside Assistance',
@@ -46,6 +46,7 @@ const TRANSLATIONS = {
       city: 'Dubai',
       country: 'United Arab Emirates',
       places: ['Dubai Marina', 'JVC', 'Business Bay', 'Deira', 'Al Quoz', 'Jumeirah'],
+      emirates: ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah'],
     },
     offerCatalogName: 'Roadside Assistance Services',
     services: {
@@ -75,6 +76,7 @@ const TRANSLATIONS = {
       // JVC kept as-is -- the abbreviation is what's actually searched
       // for in Arabic-market UAE usage too, not a translated form.
       places: ['دبي مارينا', 'JVC', 'الخليج التجاري', 'ديرة', 'القوز', 'جميرا'],
+      emirates: ['دبي', 'أبوظبي', 'الشارقة', 'عجمان', 'أم القيوين', 'رأس الخيمة', 'الفجيرة'],
     },
     offerCatalogName: 'خدمات المساعدة على الطريق',
     services: {
@@ -102,6 +104,7 @@ const TRANSLATIONS = {
       city: 'دبئی',
       country: 'متحدہ عرب امارات',
       places: ['دبئی مرینا', 'JVC', 'بزنس بے', 'دیرہ', 'القوز', 'جمیرا'],
+      emirates: ['دبئی', 'ابوظبی', 'شارجہ', 'عجمان', 'ام القیوین', 'راس الخیمہ', 'فجیرہ'],
     },
     offerCatalogName: 'روڈ سائیڈ اسسٹنس خدمات',
     services: {
@@ -179,6 +182,7 @@ function buildSchema(lang) {
     areaServed: [
       { '@type': 'City', name: t.areaServed.city },
       { '@type': 'Country', name: t.areaServed.country },
+      ...t.areaServed.emirates.map((name) => ({ '@type': 'AdministrativeArea', name })),
       ...t.areaServed.places.map((name) => ({ '@type': 'Place', name })),
     ],
     openingHoursSpecification: {
