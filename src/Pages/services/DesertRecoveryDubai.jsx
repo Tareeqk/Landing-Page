@@ -10,7 +10,7 @@ const config = {
   heroImage: '/new/Recovery_Van.webp',
   heroAlt: 'Desert Recovery Service in Dubai',
   intro: 'We provide dependable desert recovery services for cars, SUVs, and 4x4s stuck in sand, dunes, or off-road areas. Our team works fast, stays professional, and focuses on safe vehicle recovery across Dubai.',
-  responseTime: '15 minutes',
+  responseTime: '20 minutes',
   responseDesc: 'Getting stuck in sand can happen in an instant, especially in Dubai’s desert areas. Our recovery team reaches you quickly on average and handles safe vehicle recovery on the spot, whether you’re buried in sand, stuck in dunes, or unable to move off-road.',
   whatIsService: 'Tareeqk provides reliable desert recovery services for vehicles stuck in sand, dunes, or off-road terrain across Dubai. We provide dependable desert recovery services for cars, SUVs, and 4x4s stuck in sand, dunes, or off-road areas. Our team works fast, stays professional, and focuses on safe vehicle recovery across Dubai.',
   areas: [
@@ -19,7 +19,7 @@ const config = {
   ],
   whyUs: [
     '24/7 availability — we operate day and night, including weekends and public holidays.',
-    'Average 15-minute response time across Dubai for desert and off-road recovery.',
+    'Average 20-minute response time across Dubai for desert and off-road recovery.',
     'Transparent, affordable pricing with no hidden charges.',
     'Licensed and insured recovery operators with professional recovery trucks and equipment.',
   ],

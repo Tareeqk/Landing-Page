@@ -20,7 +20,7 @@ const config = {
   heroImage: '/new/Recovery_Van.webp',
   heroAlt: 'Roadside Assistance Dubai',
   intro: 'Stuck with a dead battery, flat tyre, or locked out? Tareeqk\'s 24/7 roadside assistance covers every kind of breakdown in Dubai — one call gets you a certified technician, fast.',
-  responseTime: '15 minutes',
+  responseTime: '20 minutes',
   responseDesc: 'Whatever\'s gone wrong with your car, the nearest available Tareeqk unit is dispatched the moment you request help — day or night, anywhere in Dubai.',
   whatIsService: 'Roadside assistance is on-the-spot help for any vehicle problem that leaves you stranded — a dead battery, a flat tyre, a locked car, or a breakdown that needs full recovery. Tareeqk brings every one of these services under one 24/7 dispatch: certified technicians reach you wherever you are in Dubai, diagnose the issue on-site, and either fix it there or arrange recovery to a garage of your choice.',
   areas: [
@@ -43,7 +43,7 @@ const config = {
     },
     {
       q: 'How fast is roadside assistance in Dubai?',
-      a: 'Average response time is 15 minutes, though it can vary slightly by area and traffic. Share your live location by phone, WhatsApp, or the app for the fastest dispatch.',
+      a: 'Average response time is 20 minutes, though it can vary slightly by area and traffic. Share your live location by phone, WhatsApp, or the app for the fastest dispatch.',
     },
     {
       q: 'Is roadside assistance available 24/7 in Dubai?',

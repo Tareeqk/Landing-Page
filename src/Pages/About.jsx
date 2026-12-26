@@ -295,7 +295,7 @@ function useAboutStyles() {
         .abt-principle-item { flex: 1 1 100%; border-inline-end: none !important; }
       }
 
-      /* ── Value proposition — one stat-hero card (15-min ETA is the
+      /* ── Value proposition — one stat-hero card (20-min ETA is the
          single most decision-relevant number on the page) plus a
          compact feature list, instead of five identical cards. ── */
       .abt-trust-layout {
@@ -966,7 +966,7 @@ export default function About({ isSection = false }) {
             </h2>
           </div>
 
-          {/* Stat-hero (the 15-min ETA — the single most decision-relevant
+          {/* Stat-hero (the 20-min ETA — the single most decision-relevant
               number on this page) + a compact feature list for the rest,
               instead of five identical cards. */}
           <div className="abt-trust-layout">

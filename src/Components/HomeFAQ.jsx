@@ -83,7 +83,7 @@ function useHomeFaqStyles() {
 const FAQS_FALLBACK = [
   {
     q: "How fast can Tareeqk reach me in Dubai?",
-    a: "Our average response time is 15–20 minutes anywhere in Dubai. Once you request help via the app, call, or WhatsApp, the nearest certified unit is dispatched immediately.",
+    a: "Our average response time is 20 minutes anywhere in Dubai. Once you request help via the app, call, or WhatsApp, the nearest certified unit is dispatched immediately.",
   },
   {
     q: "What services does Tareeqk offer?",

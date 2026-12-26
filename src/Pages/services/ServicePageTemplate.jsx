@@ -636,6 +636,9 @@ export default function ServicePageTemplate({ config }) {
               <HeroButton onClick={handleDownload} aria-label={t('servicePageTemplate.downloadAppAria', 'Download Tareeqk App')}>
                 {t('servicePageTemplate.downloadApp', 'Download The App')}
               </HeroButton>
+              <HeroButton variant="ghost" icon={<WhatsAppIcon />} onClick={handleWhatsApp}>
+                {t('whatsapp', 'WhatsApp us')}
+              </HeroButton>
             </div>
 
           </div>

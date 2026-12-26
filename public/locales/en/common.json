@@ -90,7 +90,7 @@
     "callNow": "Call Now",
     "heroTruckAlt": "Tareeqk tow truck",
     "trust": {
-      "dispatchValue": "15-min",
+      "dispatchValue": "20-min",
       "dispatchLabel": "Avg. Dispatch in Dubai",
       "availabilityValue": "24/7",
       "availabilityLabel": "Around The Clock",
@@ -165,7 +165,7 @@
     "originsTag": "Origins",
     "originsTitle": "Your Trusted Roadside Partner.",
     "originsP1": "Tareeqk is a smart, app-based <strong>roadside assistance</strong> platform designed to connect drivers across <strong>Dubai</strong> with <strong>fast, reliable support</strong> whenever they need it. Whether you're dealing with a <strong>vehicle breakdown</strong>, require <strong>car recovery</strong> or <strong>towing</strong>, need a <strong>battery jump start</strong>, <strong>tyre repair</strong>, or <strong>puncture assistance</strong>, help is just a few taps away.",
-    "originsP2": "With an estimated arrival time of 15 minutes, our network of experienced roadside professionals is committed to delivering prompt, safe, and efficient assistance. Every request is managed with transparency, professionalism, and a customer-first approach, ensuring a smooth experience from the moment you book a service until you're back on the road. At Tareeqk, we're more than a roadside assistance provider—we're a trusted mobility partner dedicated to keeping Dubai's drivers safe, connected, and moving with confidence, 24 hours a day.",
+    "originsP2": "With an estimated arrival time of 20 minutes, our network of experienced roadside professionals is committed to delivering prompt, safe, and efficient assistance. Every request is managed with transparency, professionalism, and a customer-first approach, ensuring a smooth experience from the moment you book a service until you're back on the road. At Tareeqk, we're more than a roadside assistance provider—we're a trusted mobility partner dedicated to keeping Dubai's drivers safe, connected, and moving with confidence, 24 hours a day.",
     "statFounded": "Founded",
     "statRescues": "Rescues",
     "statRating": "Rating",
@@ -173,8 +173,8 @@
     "rtaSubtitle": "Dubai certified operator",
     "valuesTag": "The Value Proposition",
     "valuesTitle": "Why Drivers Trust Tareeqk ",
-    "value1Title": "15-Min Estimated Arrival",
-    "value1Body": "Our team responds quickly with an estimated arrival time of 15 minutes, helping you get back on the road without unnecessary delays.",
+    "value1Title": "20-Min Estimated Arrival",
+    "value1Body": "Our team responds quickly with an estimated arrival time of 20 minutes, helping you get back on the road without unnecessary delays.",
     "value2Title": "Transparent Pricing",
     "value2Body": "We provide clear and upfront pricing before every service, so you know exactly what to expect with no hidden charges.",
     "value3Title": "Experienced Professionals",
@@ -283,7 +283,7 @@
     "svc6Title": "Desert Recovery Dubai",
     "svc6Desc": "Reliable recovery for cars, SUVs, and 4x4s stuck in sand, dunes, or off-road terrain — fast, professional, and safe.",
     "svc6b1": "Sand, dune & off-road recovery",
-    "svc6b2": "Average 15-minute response",
+    "svc6b2": "Average 20-minute response",
     "svc6b3": "Professional recovery equipment",
     "svc6b4": "Live GPS location dispatch",
     "svc7Title": "Bike Recovery Service Dubai",
@@ -375,7 +375,7 @@
     "button": "Learn More About Us",
     "badgeTitle": "Trusted Since 2022",
     "badgeText": "Dubai's #1 recovery platform",
-    "time": "15 min",
+    "time": "20 min",
     "learnMore": "Learn More"
   },
   "offer": {
@@ -1200,7 +1200,7 @@
       },
       {
         "question": "How fast can Tareeqk reach me in Dubai?",
-        "answer": "Our average response time is 15–20 minutes anywhere in Dubai. Once you request help via the app, call, or WhatsApp, the nearest certified unit is dispatched immediately."
+        "answer": "Our average response time is 20 minutes anywhere in Dubai. Once you request help via the app, call, or WhatsApp, the nearest certified unit is dispatched immediately."
       },
       {
         "question": "Is Tareeqk available 24/7?",
@@ -2022,14 +2022,14 @@
     "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Dubai Marina – 24/7 Fast Response | Tareeqk",
-      "description": "Car recovery and roadside assistance in Dubai Marina. Tareeqk dispatches within 15 minutes, 24/7. Call or WhatsApp for instant help."
+      "description": "Car recovery and roadside assistance in Dubai Marina. Tareeqk dispatches within 20 minutes, 24/7. Call or WhatsApp for instant help."
     },
     "areaDescription": "Dubai Marina is one of Dubai's busiest residential and tourism hubs, home to thousands of residents, hotels, and visitors. With heavy traffic on Marina Walk, Sheikh Zayed Road access roads, and the surrounding JBR area, vehicle breakdowns happen frequently. Tareeqk provides fast, reliable car recovery and roadside assistance throughout Dubai Marina and the surrounding waterfront district.",
     "responseDescription": "Our team has units positioned across the Marina and JBR area. Once you request help, the nearest available truck is dispatched immediately — reaching most Dubai Marina locations within 20 minutes.",
     "faqs": [
       {
         "question": "How fast can you reach Dubai Marina?",
-        "answer": "Our average response time to Dubai Marina is 15 minutes. We have units positioned in the surrounding area for rapid dispatch."
+        "answer": "Our average response time to Dubai Marina is 20 minutes. We have units positioned in the surrounding area for rapid dispatch."
       },
       {
         "question": "Do you cover JBR and The Walk as well?",
@@ -2073,13 +2073,13 @@
     "area": "Business Bay",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Business Bay Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Business Bay Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Business Bay Dubai. 15-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
+      "description": "Car recovery and roadside assistance in Business Bay Dubai. 20-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
     },
     "areaDescription": "Business Bay is Dubai's central business district, home to major corporate towers, hotels, and residential complexes along the Dubai Canal. With its dense traffic and underground car parks, vehicle issues are common. Tareeqk provides fast, professional car recovery and roadside assistance throughout Business Bay — minimising downtime for residents and professionals.",
-    "responseDescription": "Business Bay is centrally located, which means our nearest unit is usually only minutes away. We navigate the area's busy roads and underground facilities efficiently, targeting a 15-minute response time.",
+    "responseDescription": "Business Bay is centrally located, which means our nearest unit is usually only minutes away. We navigate the area's busy roads and underground facilities efficiently, targeting a 20-minute response time.",
     "faqs": [
       {
         "question": "Can you recover a car from a Business Bay office tower car park?",
@@ -2087,7 +2087,7 @@
       },
       {
         "question": "How fast is car recovery in Business Bay?",
-        "answer": "Average response time is 15 minutes. Business Bay's central location means we often reach you faster."
+        "answer": "Average response time is 20 minutes. Business Bay's central location means we often reach you faster."
       },
       {
         "question": "Do you cover the Downtown Dubai area nearby?",
@@ -2107,10 +2107,10 @@
     "area": "Downtown Dubai",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Downtown Dubai Burj Khalifa",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Downtown Dubai – 24/7 Fast Response | Tareeqk",
-      "description": "Car recovery and roadside assistance in Downtown Dubai. Tareeqk reaches Burj Khalifa, Dubai Mall and DIFC areas in 15 minutes, 24/7."
+      "description": "Car recovery and roadside assistance in Downtown Dubai. Tareeqk reaches Burj Khalifa, Dubai Mall and DIFC areas in 20 minutes, 24/7."
     },
     "areaDescription": "Downtown Dubai is the city's most iconic district, home to the Burj Khalifa, Dubai Mall, and Sheikh Mohammed Bin Rashid Boulevard. Dense traffic, valet zones, and multi-level car parks make breakdowns particularly stressful here. Tareeqk provides fast, discreet car recovery and roadside assistance throughout Downtown Dubai, from the Opera District to Business Bay Crossing.",
     "responseDescription": "With units stationed close to Downtown's major towers, we navigate the Boulevard and surrounding service roads quickly — reaching most Downtown Dubai locations within 20 minutes, even during peak mall traffic.",
@@ -2121,7 +2121,7 @@
       },
       {
         "question": "How fast can Tareeqk reach Downtown Dubai?",
-        "answer": "Our average response time in Downtown Dubai is 15 minutes, even with the area's heavy traffic and one-way systems."
+        "answer": "Our average response time in Downtown Dubai is 20 minutes, even with the area's heavy traffic and one-way systems."
       },
       {
         "question": "Do you cover DIFC and the Opera District too?",
@@ -2157,7 +2157,7 @@
     "area": "Deira",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Deira Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Deira Dubai – 24/7 Fast Response | Tareeqk",
       "description": "Car recovery and roadside assistance in Deira, Dubai. 24/7 service with 20-minute response. Covering all Deira streets and surrounding areas."
@@ -2171,7 +2171,7 @@
       },
       {
         "question": "How quickly can you reach me in Deira?",
-        "answer": "Our average response time in Deira is 15 minutes. Traffic permitting, we often arrive faster."
+        "answer": "Our average response time in Deira is 20 minutes. Traffic permitting, we often arrive faster."
       },
       {
         "question": "Do you cover Sharjah border areas near Deira?",
@@ -2191,13 +2191,13 @@
     "area": "Bur Dubai",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Bur Dubai Al Fahidi Dubai Creek",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Bur Dubai – 24/7 Fast Response | Tareeqk",
       "description": "Car recovery and roadside assistance in Bur Dubai. Covering Al Fahidi, Al Mankhool and Dubai Creek. 20-minute response, 24/7."
     },
     "areaDescription": "Bur Dubai is one of the city's oldest and most culturally rich districts, with narrow streets around Al Fahidi, Meena Bazaar, and the Dubai Creek waterfront. The mix of historic lanes and busy commercial roads means breakdowns need a team that knows the area well. Tareeqk covers all of Bur Dubai with fast, experienced recovery and roadside support.",
-    "responseDescription": "Our drivers know Bur Dubai's older street layout, from Al Mankhool to Oud Metha, and can navigate narrow lanes and souk traffic to reach you in around 15 minutes.",
+    "responseDescription": "Our drivers know Bur Dubai's older street layout, from Al Mankhool to Oud Metha, and can navigate narrow lanes and souk traffic to reach you in around 20 minutes.",
     "faqs": [
       {
         "question": "Do you cover the Al Fahidi and Meena Bazaar areas?",
@@ -2205,7 +2205,7 @@
       },
       {
         "question": "How quickly can you reach Bur Dubai?",
-        "answer": "Average response time is 15 minutes, accounting for Bur Dubai's narrower streets and souk-area traffic."
+        "answer": "Average response time is 20 minutes, accounting for Bur Dubai's narrower streets and souk-area traffic."
       },
       {
         "question": "Do you also cover Oud Metha nearby?",
@@ -2237,13 +2237,13 @@
     "area": "Al Barsha",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Al Barsha Dubai Mall of the Emirates",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Al Barsha Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Al Barsha, Dubai. Covering Al Barsha 1, 2, 3 and Mall of the Emirates area. 15-minute response."
+      "description": "Car recovery and roadside assistance in Al Barsha, Dubai. Covering Al Barsha 1, 2, 3 and Mall of the Emirates area. 20-minute response."
     },
     "areaDescription": "Al Barsha is a major residential and commercial district stretching along Sheikh Zayed Road near the Mall of the Emirates. With Al Barsha 1, 2, and 3 covering a wide stretch of villas, apartments, and labour accommodation zones, the area sees a steady stream of recovery requests. Tareeqk covers every part of Al Barsha with rapid, round-the-clock response.",
-    "responseDescription": "Positioned close to Sheikh Zayed Road, our units can reach most Al Barsha addresses — including the areas around Mall of the Emirates — within 15 minutes.",
+    "responseDescription": "Positioned close to Sheikh Zayed Road, our units can reach most Al Barsha addresses — including the areas around Mall of the Emirates — within 20 minutes.",
     "faqs": [
       {
         "question": "Do you cover Al Barsha 1, 2, and 3?",
@@ -2251,7 +2251,7 @@
       },
       {
         "question": "How fast can you reach Al Barsha?",
-        "answer": "Our average response time in Al Barsha is 15 minutes thanks to our Sheikh Zayed Road positioning."
+        "answer": "Our average response time in Al Barsha is 20 minutes thanks to our Sheikh Zayed Road positioning."
       },
       {
         "question": "Can you recover a car from a Mall of the Emirates car park?",
@@ -2275,7 +2275,7 @@
       },
       {
         "question": "How long will it take for Tareeqk to reach me in Al Barsha?",
-        "answer": "Our estimated response time in Al Barsha is 15–20 minutes."
+        "answer": "Our estimated response time in Al Barsha is 20 minutes."
       },
       {
         "question": "What information does Tareeqk need from me when I call?",
@@ -2291,13 +2291,13 @@
     "area": "Jumeirah",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Jumeirah Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Jumeirah Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Jumeirah, Dubai. 24/7 service, 15-minute response. Covering Jumeirah 1, 2, 3, and surrounding areas."
+      "description": "Car recovery and roadside assistance in Jumeirah, Dubai. 24/7 service, 20-minute response. Covering Jumeirah 1, 2, 3, and surrounding areas."
     },
     "areaDescription": "Jumeirah is one of Dubai's most prestigious coastal residential districts, spanning Jumeirah 1, 2, and 3 along the Arabian Gulf. With wide beachfront roads, Villa communities, and proximity to major landmarks, it's a key area for both residents and visitors. Tareeqk covers all of Jumeirah with fast, discreet, professional car recovery and roadside assistance.",
-    "responseDescription": "Jumeirah's straight coastal roads and well-mapped streets allow our team to navigate quickly. We dispatch the nearest available unit to your location in Jumeirah and typically arrive within 15 minutes.",
+    "responseDescription": "Jumeirah's straight coastal roads and well-mapped streets allow our team to navigate quickly. We dispatch the nearest available unit to your location in Jumeirah and typically arrive within 20 minutes.",
     "faqs": [
       {
         "question": "Do you cover Jumeirah 1, 2, and 3?",
@@ -2305,7 +2305,7 @@
       },
       {
         "question": "How fast can you reach Jumeirah?",
-        "answer": "Our average response time in Jumeirah is 15 minutes. Jumeirah's clear road layout helps our team reach you efficiently."
+        "answer": "Our average response time in Jumeirah is 20 minutes. Jumeirah's clear road layout helps our team reach you efficiently."
       },
       {
         "question": "Do you also cover Jumeirah Beach Road and Umm Suqeim?",
@@ -2341,13 +2341,13 @@
     "area": "JVC",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery JVC Jumeirah Village Circle Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery JVC (Jumeirah Village Circle) – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in JVC Dubai. Fast 15-minute response, 24/7 service. Call or WhatsApp Tareeqk for immediate help."
+      "description": "Car recovery and roadside assistance in JVC Dubai. Fast 20-minute response, 24/7 service. Call or WhatsApp Tareeqk for immediate help."
     },
     "areaDescription": "Jumeirah Village Circle (JVC) is a large, fast-growing residential community in Dubai with an extensive internal road network. Its circular layout and multiple entry/exit points can make navigation challenging — especially during a breakdown. Tareeqk's team knows JVC's road structure well and can locate and reach you quickly anywhere within the community.",
-    "responseDescription": "JVC's circular internal roads can be confusing. Share your GPS pin via the Tareeqk app or WhatsApp and our team will navigate directly to you — typically arriving within 15 minutes.",
+    "responseDescription": "JVC's circular internal roads can be confusing. Share your GPS pin via the Tareeqk app or WhatsApp and our team will navigate directly to you — typically arriving within 20 minutes.",
     "faqs": [
       {
         "question": "Can you find me inside JVC if I'm not sure of my exact location?",
@@ -2355,7 +2355,7 @@
       },
       {
         "question": "How quickly can Tareeqk reach JVC?",
-        "answer": "Our average response time in JVC is 15 minutes. We have units in the Al Barsha and surrounding areas ready to dispatch."
+        "answer": "Our average response time in JVC is 20 minutes. We have units in the Al Barsha and surrounding areas ready to dispatch."
       },
       {
         "question": "Do you cover JVT (Jumeirah Village Triangle) as well?",
@@ -2387,13 +2387,13 @@
     "area": "JLT",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery JLT Jumeirah Lake Towers Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery JLT (Jumeirah Lake Towers) – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in JLT Dubai. Covering all clusters around the lakes. 15-minute response, 24/7 service."
+      "description": "Car recovery and roadside assistance in JLT Dubai. Covering all clusters around the lakes. 20-minute response, 24/7 service."
     },
     "areaDescription": "Jumeirah Lake Towers (JLT) is a dense cluster of high-rise towers built around a series of man-made lakes, just off Sheikh Zayed Road near Dubai Marina. With dozens of numbered clusters and shared basement car parks, finding a specific tower during a breakdown can be tricky. Tareeqk's team knows the cluster layout well and dispatches quickly to any JLT address.",
-    "responseDescription": "We know JLT's cluster numbering system and basement parking layouts, so our team can locate your tower quickly — typically arriving within 15 minutes.",
+    "responseDescription": "We know JLT's cluster numbering system and basement parking layouts, so our team can locate your tower quickly — typically arriving within 20 minutes.",
     "faqs": [
       {
         "question": "Can you find my tower if I only know the cluster number?",
@@ -2401,7 +2401,7 @@
       },
       {
         "question": "How fast can Tareeqk reach JLT?",
-        "answer": "Our average response time in JLT is 15 minutes, with units positioned nearby in Dubai Marina and JVC."
+        "answer": "Our average response time in JLT is 20 minutes, with units positioned nearby in Dubai Marina and JVC."
       },
       {
         "question": "Do you cover the JLT basement and podium car parks?",
@@ -2433,13 +2433,13 @@
     "area": "Dubai Silicon Oasis",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Dubai Silicon Oasis DSO",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Dubai Silicon Oasis – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Dubai Silicon Oasis. Covering DSO residential and tech park zones. 15-minute response, 24/7."
+      "description": "Car recovery and roadside assistance in Dubai Silicon Oasis. Covering DSO residential and tech park zones. 20-minute response, 24/7."
     },
     "areaDescription": "Dubai Silicon Oasis (DSO) is a free zone and residential community built around a technology park, located along Sheikh Mohammed Bin Zayed Road. It combines villa communities, apartment clusters, and commercial tech offices spread across a wide area. Tareeqk covers all of DSO with reliable recovery and roadside assistance, from the residential zones to the business park.",
-    "responseDescription": "DSO's wide layout means slightly longer travel distances, but our units cover the area regularly — reaching most locations within 15 minutes.",
+    "responseDescription": "DSO's wide layout means slightly longer travel distances, but our units cover the area regularly — reaching most locations within 20 minutes.",
     "faqs": [
       {
         "question": "Do you cover both the residential and tech park areas of DSO?",
@@ -2447,7 +2447,7 @@
       },
       {
         "question": "How long does it take to reach Dubai Silicon Oasis?",
-        "answer": "Our average response time is 15 minutes due to DSO's wider road network."
+        "answer": "Our average response time is 20 minutes due to DSO's wider road network."
       },
       {
         "question": "Do you also serve the areas near DSO like Al Ain Road?",
@@ -2479,13 +2479,13 @@
     "area": "International City",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery International City Dubai Dragon Mart",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery International City Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in International City, Dubai. Covering all country clusters and Dragon Mart. 15-minute response."
+      "description": "Car recovery and roadside assistance in International City, Dubai. Covering all country clusters and Dragon Mart. 20-minute response."
     },
     "areaDescription": "International City is a large residential community made up of country-themed clusters — China, Russia, Morocco, Spain and more — surrounding the Dragon Mart shopping complex. Its repeating block layout and similar street names can make a breakdown location hard to describe. Tareeqk's drivers are familiar with the cluster naming system and reach any block quickly.",
-    "responseDescription": "Share your cluster name and building number, or drop a GPS pin, and our team will navigate directly to you — usually within 15 minutes.",
+    "responseDescription": "Share your cluster name and building number, or drop a GPS pin, and our team will navigate directly to you — usually within 20 minutes.",
     "faqs": [
       {
         "question": "How do I describe my location if I don't know my exact cluster?",
@@ -2493,7 +2493,7 @@
       },
       {
         "question": "How fast can you reach International City?",
-        "answer": "Our average response time is 15 minutes given the area's size and distance from central Dubai."
+        "answer": "Our average response time is 20 minutes given the area's size and distance from central Dubai."
       },
       {
         "question": "Do you cover the area around Dragon Mart?",
@@ -2525,13 +2525,13 @@
     "area": "Dubai Investment Park (DIP)",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Dubai Investment Park DIP",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Dubai Investment Park (DIP) – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Dubai Investment Park (DIP). Covering DIP 1 and 2, residential and industrial zones. 15-minute response."
+      "description": "Car recovery and roadside assistance in Dubai Investment Park (DIP). Covering DIP 1 and 2, residential and industrial zones. 20-minute response."
     },
     "areaDescription": "Dubai Investment Park (DIP) is a sprawling mixed-use zone combining residential communities, warehouses, and light industrial units near Expo City and Al Maktoum Airport. Its scale and the mix of residential DIP 2 villas with industrial DIP 1 facilities mean recovery jobs here often involve longer distances. Tareeqk covers all of DIP with dependable, scheduled or emergency dispatch.",
-    "responseDescription": "Given DIP's distance from central Dubai, we aim for a 15-minute response, with units that regularly service the surrounding Jebel Ali and Expo corridor.",
+    "responseDescription": "Given DIP's distance from central Dubai, we aim for a 20-minute response, with units that regularly service the surrounding Jebel Ali and Expo corridor.",
     "faqs": [
       {
         "question": "Do you cover both DIP 1 and DIP 2?",
@@ -2539,7 +2539,7 @@
       },
       {
         "question": "How long does recovery take in DIP?",
-        "answer": "Our average response time is 15 minutes due to the area's distance from central Dubai."
+        "answer": "Our average response time is 20 minutes due to the area's distance from central Dubai."
       },
       {
         "question": "Can you recover a commercial vehicle or van from a DIP warehouse?",
@@ -2571,13 +2571,13 @@
     "area": "Dubai Sports City",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Dubai Sports City Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Dubai Sports City – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Dubai Sports City. Covering all residential towers and stadium areas. 15-minute response, 24/7."
+      "description": "Car recovery and roadside assistance in Dubai Sports City. Covering all residential towers and stadium areas. 20-minute response, 24/7."
     },
     "areaDescription": "Dubai Sports City is a residential and sporting hub built around several stadiums and academies, located off Sheikh Mohammed Bin Zayed Road near Motor City. With a mix of apartment towers, villa clusters, and event-day traffic around the cricket stadium and golf courses, vehicle issues here need a team that can adapt quickly. Tareeqk covers the full Sports City area.",
-    "responseDescription": "We track event schedules around the stadiums to plan routes accordingly, generally reaching Dubai Sports City addresses within 15 minutes.",
+    "responseDescription": "We track event schedules around the stadiums to plan routes accordingly, generally reaching Dubai Sports City addresses within 20 minutes.",
     "faqs": [
       {
         "question": "Do you cover the residential towers in Dubai Sports City?",
@@ -2585,7 +2585,7 @@
       },
       {
         "question": "How fast can you reach Dubai Sports City?",
-        "answer": "Average response time is 15 minutes, slightly longer on event days due to stadium traffic."
+        "answer": "Average response time is 20 minutes, slightly longer on event days due to stadium traffic."
       },
       {
         "question": "Is recovery available during cricket or golf events nearby?",
@@ -2613,13 +2613,13 @@
     "area": "Motor City",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Motor City Dubai Autodrome",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Motor City Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Motor City, Dubai. Covering Green Community and Dubai Autodrome areas. 15-minute response."
+      "description": "Car recovery and roadside assistance in Motor City, Dubai. Covering Green Community and Dubai Autodrome areas. 20-minute response."
     },
     "areaDescription": "Motor City is a residential community centred around the Dubai Autodrome, home to the Green Community villas and several apartment clusters. Located close to Dubai Sports City and Al Qudra Road, it's popular with families and motorsport enthusiasts alike. Tareeqk covers all of Motor City, from the Green Community to the Autodrome service roads.",
-    "responseDescription": "Our units regularly service the Motor City and Sports City corridor, reaching most addresses within 15 minutes, including evenings around track-day events.",
+    "responseDescription": "Our units regularly service the Motor City and Sports City corridor, reaching most addresses within 20 minutes, including evenings around track-day events.",
     "faqs": [
       {
         "question": "Do you cover the Green Community in Motor City?",
@@ -2627,7 +2627,7 @@
       },
       {
         "question": "How fast can you reach Motor City?",
-        "answer": "Our average response time is 15 minutes for Motor City addresses."
+        "answer": "Our average response time is 20 minutes for Motor City addresses."
       },
       {
         "question": "Can you help near the Dubai Autodrome on event days?",
@@ -2647,7 +2647,7 @@
       },
       {
         "question": "Is there a car recovery service near me in Motor City right now?",
-        "answer": "Yes, Tareeqk operates 24/7 across Motor City, including Green Community, Uptown Motor City, and areas near the Dubai Autodrome, with an average 15-minute response time."
+        "answer": "Yes, Tareeqk operates 24/7 across Motor City, including Green Community, Uptown Motor City, and areas near the Dubai Autodrome, with an average 20-minute response time."
       }
     ]
   },
@@ -2655,13 +2655,13 @@
     "area": "Mirdif",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Mirdif Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Mirdif Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Mirdif, Dubai. Covering all Mirdif villa communities and Mirdif City Centre. 15-minute response."
+      "description": "Car recovery and roadside assistance in Mirdif, Dubai. Covering all Mirdif villa communities and Mirdif City Centre. 20-minute response."
     },
     "areaDescription": "Mirdif is a quiet, established villa community in eastern Dubai, close to Dubai International Airport and Mirdif City Centre. Its grid of residential streets and proximity to Emirates Road make it a popular family neighbourhood, though its distance from central Dubai means breakdowns can leave drivers waiting longer with other providers. Tareeqk covers Mirdif with the same 24/7 dispatch as the rest of the city.",
-    "responseDescription": "We keep units positioned to serve eastern Dubai communities like Mirdif, typically reaching villa addresses or the City Centre area within 15 minutes.",
+    "responseDescription": "We keep units positioned to serve eastern Dubai communities like Mirdif, typically reaching villa addresses or the City Centre area within 20 minutes.",
     "faqs": [
       {
         "question": "Do you cover all Mirdif villa communities?",
@@ -2669,7 +2669,7 @@
       },
       {
         "question": "How fast can you reach Mirdif?",
-        "answer": "Our average response time in Mirdif is 15 minutes, given its distance from central Dubai."
+        "answer": "Our average response time in Mirdif is 20 minutes, given its distance from central Dubai."
       },
       {
         "question": "Can you recover a car from near Mirdif City Centre?",
@@ -2689,13 +2689,13 @@
     "area": "Al Qusais",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Al Qusais Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Al Qusais Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Al Qusais, Dubai. Covering residential and industrial zones near Sharjah border. 15-minute response."
+      "description": "Car recovery and roadside assistance in Al Qusais, Dubai. Covering residential and industrial zones near Sharjah border. 20-minute response."
     },
     "areaDescription": "Al Qusais is a busy residential and industrial district in northern Dubai, close to the Sharjah border and Dubai International Airport. It combines older apartment buildings, labour accommodation, and a sizable industrial zone, all served by busy roads like Damascus Street and the Al Ittihad corridor. Tareeqk covers all of Al Qusais with fast, reliable recovery and roadside support.",
-    "responseDescription": "Our team knows Al Qusais' mix of residential streets and industrial roads well, and typically reaches you within 15 minutes regardless of which side of the district you're on.",
+    "responseDescription": "Our team knows Al Qusais' mix of residential streets and industrial roads well, and typically reaches you within 20 minutes regardless of which side of the district you're on.",
     "faqs": [
       {
         "question": "Do you cover both Al Qusais residential and industrial areas?",
@@ -2703,7 +2703,7 @@
       },
       {
         "question": "How fast can you reach Al Qusais?",
-        "answer": "Our average response time in Al Qusais is 15 minutes."
+        "answer": "Our average response time in Al Qusais is 20 minutes."
       },
       {
         "question": "Do you cover areas near the Sharjah border close to Al Qusais?",
@@ -2731,10 +2731,10 @@
     "area": "Al Quoz",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Al Quoz Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Al Quoz Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Al Quoz, Dubai. 15-minute response, 24/7. Covering Al Quoz Industrial, Al Quoz 1, 2, 3, 4."
+      "description": "Car recovery and roadside assistance in Al Quoz, Dubai. 20-minute response, 24/7. Covering Al Quoz Industrial, Al Quoz 1, 2, 3, 4."
     },
     "areaDescription": "Al Quoz is a large mixed-use district in Dubai that includes industrial zones, warehouses, art spaces, and residential areas. It sits centrally between Sheikh Zayed Road and Al Khail Road, making it a key area for businesses and commuters alike. Tareeqk covers all of Al Quoz — including the Industrial areas 1, 2, 3, and 4 — with fast car recovery and roadside assistance.",
     "responseDescription": "Al Quoz's central location means our units are never far away. We cover all Al Quoz Industrial and residential sub-areas and aim for a 20-minute response time to any location within the district.",
@@ -2745,7 +2745,7 @@
       },
       {
         "question": "How fast can you reach Al Quoz?",
-        "answer": "Our average response time to Al Quoz is 15 minutes. The area's central location often means faster arrival."
+        "answer": "Our average response time to Al Quoz is 20 minutes. The area's central location often means faster arrival."
       },
       {
         "question": "Can you tow a heavy vehicle or van in Al Quoz?",
@@ -2765,13 +2765,13 @@
     "area": "Jebel Ali",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Jebel Ali Dubai Free Zone",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Jebel Ali Dubai – 24/7 | Tareeqk",
       "description": "Car recovery and roadside assistance in Jebel Ali, Dubai. Covering the free zone, port area and residential village. 30-minute response."
     },
     "areaDescription": "Jebel Ali is home to one of the world's largest man-made ports and a major free zone, alongside the residential Jebel Ali Village and Discovery Gardens nearby. The area's industrial scale, heavy truck traffic, and long internal roads mean recovery here often covers more ground than in central Dubai. Tareeqk services all of Jebel Ali, from the port and free zone to the residential pockets.",
-    "responseDescription": "Given Jebel Ali's size and distance from the city centre, we aim for a 15-minute response, with units that regularly cover the wider Jebel Ali–DIP corridor.",
+    "responseDescription": "Given Jebel Ali's size and distance from the city centre, we aim for a 20-minute response, with units that regularly cover the wider Jebel Ali–DIP corridor.",
     "faqs": [
       {
         "question": "Do you cover the Jebel Ali Free Zone and port area?",
@@ -2779,7 +2779,7 @@
       },
       {
         "question": "How long does recovery take in Jebel Ali?",
-        "answer": "Our average response time is 15 minutes due to the area's scale and distance from central Dubai."
+        "answer": "Our average response time is 20 minutes due to the area's scale and distance from central Dubai."
       },
       {
         "question": "Can you recover a truck or commercial vehicle in Jebel Ali?",
@@ -2799,13 +2799,13 @@
     "area": "Palm Jumeirah",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Palm Jumeirah Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Palm Jumeirah – 24/7 Fast Response | Tareeqk",
       "description": "Car recovery and roadside assistance on Palm Jumeirah, Dubai. Covering the Trunk, Fronds and Crescent. 25-minute response, 24/7."
     },
     "areaDescription": "Palm Jumeirah is Dubai's iconic man-made island, with villas along the Fronds, apartments on the Trunk, and resorts on the outer Crescent. Because the island connects to the mainland by a single access road, breakdowns here can mean a longer wait with the wrong provider. Tareeqk keeps units ready to cross onto the Palm quickly and reach any Frond, the Trunk, or the Crescent.",
-    "responseDescription": "We monitor traffic on the Palm's access bridge and plan routes accordingly, generally reaching Trunk and Frond addresses within 15 minutes.",
+    "responseDescription": "We monitor traffic on the Palm's access bridge and plan routes accordingly, generally reaching Trunk and Frond addresses within 20 minutes.",
     "faqs": [
       {
         "question": "Do you cover all the Fronds on Palm Jumeirah?",
@@ -2813,7 +2813,7 @@
       },
       {
         "question": "How fast can you reach Palm Jumeirah?",
-        "answer": "Our average response time is 15 minutes, accounting for the single access road onto the island."
+        "answer": "Our average response time is 20 minutes, accounting for the single access road onto the island."
       },
       {
         "question": "Can you recover a car from a Palm Jumeirah villa driveway?",
@@ -2845,13 +2845,13 @@
     "area": "DIFC",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery DIFC Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery DIFC Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in DIFC Dubai. 15-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
+      "description": "Car recovery and roadside assistance in DIFC Dubai. 20-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
     },
     "areaDescription": "DIFC (Dubai International Financial Centre) is Dubai's global finance and business hub, home to major banks, law firms, and the Gate Building's cluster of corporate towers. With valet stands, underground parking levels, and constant traffic along Al Mustaqbal Street and Sheikh Zayed Road, vehicle breakdowns can strand professionals during business hours. Tareeqk provides fast, discreet car recovery and roadside assistance throughout DIFC and its surrounding towers.",
-    "responseDescription": "DIFC sits centrally between Downtown Dubai and Trade Centre, so our nearest unit is rarely far away. We're equipped to handle valet areas and underground parking levels, targeting a 15-minute response time.",
+    "responseDescription": "DIFC sits centrally between Downtown Dubai and Trade Centre, so our nearest unit is rarely far away. We're equipped to handle valet areas and underground parking levels, targeting a 20-minute response time.",
     "faqs": [
       {
         "question": "Can you recover a car from DIFC's underground or valet parking?",
@@ -2859,7 +2859,7 @@
       },
       {
         "question": "How fast is car recovery in DIFC?",
-        "answer": "Average response time is 15 minutes. DIFC's central location between Downtown Dubai and Trade Centre means we're usually close by."
+        "answer": "Average response time is 20 minutes. DIFC's central location between Downtown Dubai and Trade Centre means we're usually close by."
       },
       {
         "question": "Do you cover Downtown Dubai and Trade Centre nearby?",
@@ -2879,13 +2879,13 @@
     "area": "Dubai Hills Estate",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Dubai Hills Estate",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Dubai Hills Estate – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Dubai Hills Estate. 15-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
+      "description": "Car recovery and roadside assistance in Dubai Hills Estate. 20-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
     },
     "areaDescription": "Dubai Hills Estate is one of Dubai's largest master-planned communities, spanning villas, townhouses, and apartment clusters around Dubai Hills Golf Club and Dubai Hills Mall. Its low-density layout means longer distances between homes and main roads, and residents rely on Al Khail Road and Umm Suqeim Road for access. Tareeqk provides reliable car recovery and roadside assistance across every villa cluster and apartment tower in Dubai Hills Estate.",
-    "responseDescription": "Because Dubai Hills Estate is spread across a large area, we position units near its main access roads so we can reach any villa cluster or tower quickly, targeting a 15-minute response time.",
+    "responseDescription": "Because Dubai Hills Estate is spread across a large area, we position units near its main access roads so we can reach any villa cluster or tower quickly, targeting a 20-minute response time.",
     "faqs": [
       {
         "question": "Do you cover villa communities inside Dubai Hills Estate, not just the towers?",
@@ -2893,7 +2893,7 @@
       },
       {
         "question": "How fast is car recovery in Dubai Hills Estate?",
-        "answer": "Average response time is 15 minutes, though it can vary slightly depending on which part of the community you're in."
+        "answer": "Average response time is 20 minutes, though it can vary slightly depending on which part of the community you're in."
       },
       {
         "question": "Do you cover the area near Dubai Hills Mall and the golf course?",
@@ -2913,13 +2913,13 @@
     "area": "Discovery Gardens",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Discovery Gardens Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Discovery Gardens Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Discovery Gardens Dubai. 15-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
+      "description": "Car recovery and roadside assistance in Discovery Gardens Dubai. 20-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
     },
     "areaDescription": "Discovery Gardens is a dense residential community of themed mid-rise apartment clusters near Ibn Battuta Mall and the Gardens Metro Station. Tight internal roads, shared parking basements, and heavy traffic on nearby Sheikh Zayed Road make breakdowns especially disruptive here. Tareeqk provides fast car recovery and roadside assistance throughout Discovery Gardens' clusters and surrounding car parks.",
-    "responseDescription": "Discovery Gardens' internal roads can be tricky to navigate, so our drivers know the cluster layout well. We target a 15-minute response time from request to arrival.",
+    "responseDescription": "Discovery Gardens' internal roads can be tricky to navigate, so our drivers know the cluster layout well. We target a 20-minute response time from request to arrival.",
     "faqs": [
       {
         "question": "Can you navigate Discovery Gardens' internal cluster roads?",
@@ -2927,7 +2927,7 @@
       },
       {
         "question": "How fast is car recovery in Discovery Gardens?",
-        "answer": "Average response time is 15 minutes, with units positioned near Ibn Battuta and Sheikh Zayed Road for quick access."
+        "answer": "Average response time is 20 minutes, with units positioned near Ibn Battuta and Sheikh Zayed Road for quick access."
       },
       {
         "question": "Do you cover Ibn Battuta Mall and the area near the Metro station?",
@@ -2947,13 +2947,13 @@
     "area": "Al Nahda",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Al Nahda Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Al Nahda Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Al Nahda Dubai. 15-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
+      "description": "Car recovery and roadside assistance in Al Nahda Dubai. 20-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
     },
     "areaDescription": "Al Nahda is a densely populated residential and commercial district on Dubai's border with Sharjah, connected by Al Ittihad Road and Dubai's Al Nahda Metro Station. Cross-border commuter traffic makes this one of the busiest corridors in the city, and breakdowns here can back up traffic quickly. Tareeqk provides fast car recovery and roadside assistance throughout Al Nahda, on both sides of Al Ittihad Road.",
-    "responseDescription": "Al Nahda's traffic can be heavy, especially near the Sharjah border, so we prioritise getting a unit to you fast to clear the road safely. We target a 15-minute response time.",
+    "responseDescription": "Al Nahda's traffic can be heavy, especially near the Sharjah border, so we prioritise getting a unit to you fast to clear the road safely. We target a 20-minute response time.",
     "faqs": [
       {
         "question": "Do you cover Al Nahda near the Sharjah border?",
@@ -2961,7 +2961,7 @@
       },
       {
         "question": "How fast is car recovery in Al Nahda?",
-        "answer": "Average response time is 15 minutes, though heavy border traffic can occasionally add a few minutes."
+        "answer": "Average response time is 20 minutes, though heavy border traffic can occasionally add a few minutes."
       },
       {
         "question": "Can you help if my car breaks down in traffic on Al Ittihad Road?",
@@ -2981,13 +2981,13 @@
     "area": "Barsha Heights",
     "heroImage": "/new/Recovery_Van.webp",
     "heroAlt": "Car Recovery Barsha Heights Dubai",
-    "responseTime": "15 minutes",
+    "responseTime": "20 minutes",
     "meta": {
       "title": "Car Recovery Barsha Heights Dubai – 24/7 | Tareeqk",
-      "description": "Car recovery and roadside assistance in Barsha Heights Dubai. 15-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
+      "description": "Car recovery and roadside assistance in Barsha Heights Dubai. 20-minute response, 24/7 availability. Call or WhatsApp Tareeqk now."
     },
     "areaDescription": "Barsha Heights (formerly TECOM) is a mid- and high-rise residential district popular with young professionals, sitting between Dubai Internet City and Sheikh Zayed Road, close to Mall of the Emirates. Dense towers with shared basement parking mean vehicle issues are common here. Tareeqk provides fast car recovery and roadside assistance throughout Barsha Heights and the neighbouring media and internet free zones.",
-    "responseDescription": "Barsha Heights sits right on Sheikh Zayed Road, so our units can reach most towers quickly. We target a 15-minute response time across the district.",
+    "responseDescription": "Barsha Heights sits right on Sheikh Zayed Road, so our units can reach most towers quickly. We target a 20-minute response time across the district.",
     "faqs": [
       {
         "question": "Is Barsha Heights the same as TECOM?",
@@ -2995,7 +2995,7 @@
       },
       {
         "question": "How fast is car recovery in Barsha Heights?",
-        "answer": "Average response time is 15 minutes, with units positioned along Sheikh Zayed Road for fast access."
+        "answer": "Average response time is 20 minutes, with units positioned along Sheikh Zayed Road for fast access."
       },
       {
         "question": "Do you cover Dubai Internet City and Media City nearby?",
@@ -3035,7 +3035,7 @@
     "faqs": [
       {
         "q": "How fast can Tareeqk reach me in Dubai?",
-        "a": "Our average response time is 15–20 minutes anywhere in Dubai. Once you request help via the app, call, or WhatsApp, the nearest certified unit is dispatched immediately."
+        "a": "Our average response time is 20 minutes anywhere in Dubai. Once you request help via the app, call, or WhatsApp, the nearest certified unit is dispatched immediately."
       },
       {
         "q": "What services does Tareeqk offer?",
